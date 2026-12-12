@@ -2,7 +2,6 @@
 
 Báo cáo thực hành môn **«Система мониторинга и управление информационной безопасностью»** – Hệ thống giám sát và quản lý an toàn thông tin (Information Security Monitoring and Management). Các bài lab xây dựng quanh SIEM **Wazuh**: triển khai Wazuh server, kết nối endpoint Windows và Linux làm nguồn sự kiện (event source), phân tích sự kiện qua báo cáo.
 
-Mỗi bài lab gồm báo cáo dạng Markdown (đọc trực tiếp trên GitHub) và Word (`.docx`), ảnh chụp màn hình, cấu hình/script và báo cáo gốc tiếng Nga. Báo cáo viết bằng tiếng Việt; thuật ngữ chuyên ngành giữ nguyên tiếng Anh.
 
 ## Danh sách bài lab
 
@@ -50,8 +49,3 @@ Ubuntu 22.04 ── agent UBU-AGNT (002) ────────┘    (manager
     └── docs/                          # báo cáo gốc tiếng Nga
 ```
 
-## Ghi chú
-
-- Các tệp `docs/Lab_N_Report_RU.pdf` là báo cáo gốc bằng tiếng Nga (đã bỏ trang bìa). Các lỗi được sửa trong báo cáo tiếng Việt được ghi rõ ở các mục «Sửa so với báo cáo gốc».
-- Mật khẩu của các tài khoản mặc định (trừ `admin` – đáp án của Lab 1) đã được che trong ảnh chụp màn hình.
-- `report.csv` / `report.xlsx` của Lab 4 là dữ liệu đi kèm bài tập.
