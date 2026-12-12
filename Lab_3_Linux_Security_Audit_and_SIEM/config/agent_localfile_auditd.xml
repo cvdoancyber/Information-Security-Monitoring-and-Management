@@ -1,0 +1,10 @@
+<!--
+  Bổ sung vào /var/ossec/etc/ossec.conf của Wazuh agent, bên trong <ossec_config>.
+  Nếu gói auditd đã được cài trước Wazuh agent, khối này thường đã có sẵn trong cấu hình
+  mặc định – kiểm tra trước để tránh khai báo trùng.
+  Sau khi lưu:  sudo systemctl restart wazuh-agent
+-->
+<localfile>
+  <location>/var/log/audit/audit.log</location>
+  <log_format>audit</log_format>
+</localfile>
