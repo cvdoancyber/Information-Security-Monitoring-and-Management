@@ -1,0 +1,20 @@
+<!--
+  Bổ sung vào C:\Program Files (x86)\ossec-agent\ossec.conf, bên trong <ossec_config>.
+  Sau khi lưu, khởi động lại agent (cmd/PowerShell với quyền Administrator):
+      net stop WazuhSvc
+      net start WazuhSvc
+-->
+
+<!-- Nhật ký Security: chỉ sự kiện 4688 – A new process has been created -->
+<localfile>
+  <location>Security</location>
+  <log_format>eventchannel</log_format>
+  <query>Event/System[EventID=4688]</query>
+</localfile>
+
+<!-- Nhật ký Sysmon: Event ID 1 – Process creation, Event ID 3 – Network connection -->
+<localfile>
+  <location>Microsoft-Windows-Sysmon/Operational</location>
+  <log_format>eventchannel</log_format>
+  <query>Event/System[EventID=1 or EventID=3]</query>
+</localfile>
